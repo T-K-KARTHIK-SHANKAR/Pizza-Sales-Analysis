@@ -112,6 +112,7 @@ The repository contains the following project files:
 - `pizza_sales.csv` – Original sales dataset (if included).
 - `PIZZA SALES SQL QUERIES.docx` – Description of SQL queries with their results.
 - `Pizza Background.jpg` – Background image used in excel dashboard.
+- `pizza_dashboard.png` – Snapshot of the dashboard.
 
 ## Skills Demonstrated
 
